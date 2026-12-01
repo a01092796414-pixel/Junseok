@@ -4,7 +4,7 @@
  "cash": 0.0,
  "qty": 0.01806262207176078,
  "created": "2026-11-12",
- "last_decision_date": "2026-11-30",
+ "last_decision_date": "2026-12-01",
  "halted": false,
  "trades": [
   {
@@ -94,10 +94,14 @@
   {
    "date": "2026-11-30",
    "value": 40604.77
+  },
+  {
+   "date": "2026-12-01",
+   "value": 40406.09
   }
  ],
  "last_signal": 1,
  "last_action": "hold-position",
- "last_price": 2248000.0,
+ "last_price": 2237000.0,
  "last_note": ""
 }

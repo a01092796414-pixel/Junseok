@@ -112,3 +112,9 @@
 {"at": "2026-11-30T09:07:51+09:00", "stop_file": false, "account": "eth-momentum", "date": "2026-11-30", "signal": 0, "action": "stay-cash", "price": 2248000.0, "equity": 49128.803250982404, "note": ""}
 {"at": "2026-11-30T09:07:51+09:00", "stop_file": false, "account": "btc-hold", "date": "2026-11-30", "signal": 1, "action": "hold-position", "price": 81460000.0, "equity": 40990.75361710436, "note": ""}
 {"at": "2026-11-30T09:07:51+09:00", "stop_file": false, "account": "eth-hold", "date": "2026-11-30", "signal": 1, "action": "hold-position", "price": 2248000.0, "equity": 40604.77441731823, "note": ""}
+{"at": "2026-12-01T09:08:06+09:00", "stop_file": false, "account": "btc-momentum", "date": "2026-12-01", "signal": 0, "action": "stay-cash", "price": 80133000.0, "equity": 46964.67476379442, "note": ""}
+{"at": "2026-12-01T09:08:06+09:00", "stop_file": false, "account": "eth-ma", "date": "2026-12-01", "signal": 0, "action": "stay-cash", "price": 2237000.0, "equity": 50000.0, "note": ""}
+{"at": "2026-12-01T09:08:06+09:00", "stop_file": false, "account": "btc-ma", "date": "2026-12-01", "signal": 0, "action": "stay-cash", "price": 80133000.0, "equity": 50000.0, "note": ""}
+{"at": "2026-12-01T09:08:06+09:00", "stop_file": false, "account": "eth-momentum", "date": "2026-12-01", "signal": 0, "action": "stay-cash", "price": 2237000.0, "equity": 49128.803250982404, "note": ""}
+{"at": "2026-12-01T09:08:06+09:00", "stop_file": false, "account": "btc-hold", "date": "2026-12-01", "signal": 1, "action": "hold-position", "price": 80133000.0, "equity": 40323.0058875451, "note": ""}
+{"at": "2026-12-01T09:08:06+09:00", "stop_file": false, "account": "eth-hold", "date": "2026-12-01", "signal": 1, "action": "hold-position", "price": 2237000.0, "equity": 40406.085574528865, "note": ""}
