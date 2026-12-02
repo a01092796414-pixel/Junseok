@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:08+09:00",
+ "updated": "2026-12-02T09:08+09:00",
  "stop": false,
  "accounts": [
   {
@@ -14,7 +14,7 @@
    "returnPct": -6.07,
    "position": "현금",
    "lastAction": "stay-cash",
-   "lastDate": "2026-12-01",
+   "lastDate": "2026-12-02",
    "lastNote": "",
    "trades": 2,
    "since": "2026-11-12",
@@ -99,6 +99,10 @@
     {
      "date": "2026-12-01",
      "value": 46964.67
+    },
+    {
+     "date": "2026-12-02",
+     "value": 46964.67
     }
    ]
   },
@@ -114,7 +118,7 @@
    "returnPct": 0.0,
    "position": "현금",
    "lastAction": "stay-cash",
-   "lastDate": "2026-12-01",
+   "lastDate": "2026-12-02",
    "lastNote": "",
    "trades": 0,
    "since": "2026-11-12",
@@ -198,6 +202,10 @@
     },
     {
      "date": "2026-12-01",
+     "value": 50000.0
+    },
+    {
+     "date": "2026-12-02",
      "value": 50000.0
     }
    ]
@@ -214,7 +222,7 @@
    "returnPct": 0.0,
    "position": "현금",
    "lastAction": "stay-cash",
-   "lastDate": "2026-12-01",
+   "lastDate": "2026-12-02",
    "lastNote": "",
    "trades": 0,
    "since": "2026-11-12",
@@ -299,6 +307,10 @@
     {
      "date": "2026-12-01",
      "value": 50000.0
+    },
+    {
+     "date": "2026-12-02",
+     "value": 50000.0
     }
    ]
   },
@@ -314,7 +326,7 @@
    "returnPct": -1.74,
    "position": "현금",
    "lastAction": "stay-cash",
-   "lastDate": "2026-12-01",
+   "lastDate": "2026-12-02",
    "lastNote": "",
    "trades": 2,
    "since": "2026-11-12",
@@ -399,6 +411,10 @@
     {
      "date": "2026-12-01",
      "value": 49128.8
+    },
+    {
+     "date": "2026-12-02",
+     "value": 49128.8
     }
    ]
   },
@@ -410,11 +426,11 @@
    "strategy": "매수 후 보유",
    "enabled": true,
    "initial": 50000,
-   "equity": 40323.0,
-   "returnPct": -19.35,
+   "equity": 40441.0,
+   "returnPct": -19.12,
    "position": "보유",
    "lastAction": "hold-position",
-   "lastDate": "2026-12-01",
+   "lastDate": "2026-12-02",
    "lastNote": "",
    "trades": 1,
    "since": "2026-11-12",
@@ -499,6 +515,10 @@
     {
      "date": "2026-12-01",
      "value": 40323.01
+    },
+    {
+     "date": "2026-12-02",
+     "value": 40441.26
     }
    ]
   },
@@ -510,11 +530,11 @@
    "strategy": "매수 후 보유",
    "enabled": true,
    "initial": 50000,
-   "equity": 40406.0,
-   "returnPct": -19.19,
+   "equity": 40460.0,
+   "returnPct": -19.08,
    "position": "보유",
    "lastAction": "hold-position",
-   "lastDate": "2026-12-01",
+   "lastDate": "2026-12-02",
    "lastNote": "",
    "trades": 1,
    "since": "2026-11-12",
@@ -599,6 +619,10 @@
     {
      "date": "2026-12-01",
      "value": 40406.09
+    },
+    {
+     "date": "2026-12-02",
+     "value": 40460.27
     }
    ]
   }
